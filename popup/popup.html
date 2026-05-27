@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Keyword Analyzer</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Job Keyword Analyzer</h1>
+        
+        <!-- Results Section (shown after analysis) -->
+        <div id="results-section" class="section" style="display:none;">
+            <h2>Analysis Result</h2>
+            <div id="result-status" class="result-status"></div>
+            <div id="result-keywords" class="result-keywords"></div>
+            <button id="back-button" class="btn-secondary">← Back to Keywords</button>
+        </div>
+
+        <!-- Keywords Management Section -->
+        <div id="keywords-section" class="section">
+            <h2>Your Keywords</h2>
+            
+            <!-- Add Keyword Form -->
+            <div class="form-group">
+                <input 
+                    type="text" 
+                    id="keyword-input" 
+                    placeholder="Enter a keyword (e.g., Python, SQL, AWS)"
+                    class="input-field"
+                >
+                <button id="add-keyword-btn" class="btn-primary">Add Keyword</button>
+            </div>
+
+            <!-- Keyword List -->
+            <div id="keywords-list" class="keywords-list">
+                <p class="empty-message">No keywords added yet. Add one to get started!</p>
+            </div>
+
+            <!-- Clear All Button -->
+            <button id="clear-all-btn" class="btn-danger">Clear All Keywords</button>
+        </div>
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+</html>
